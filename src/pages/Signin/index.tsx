@@ -6,7 +6,6 @@ import { Link, useNavigate } from "react-router-dom";
 import useAuth from "../../hooks/useAuth";
 
 const Signin: React.FC = () => {
-  // aceita tanto "signin" quanto "signIn" (caso o contexto use outro nome)
   const auth = useAuth() as {
     signin?: (email: string, senha: string) => string | null;
     signIn?: (email: string, senha: string) => string | null;
@@ -30,7 +29,7 @@ const Signin: React.FC = () => {
       return;
     }
 
-    const res = doSignin(email, senha); // deve retornar string de erro ou null
+    const res = doSignin(email, senha); 
 
     if (res) {
       setError(res);
@@ -66,7 +65,7 @@ const Signin: React.FC = () => {
 
         <C.LabelError>{error}</C.LabelError>
 
-        {/* Usa o padrão do teu Button (Text/Type) */}
+      
         <Button Text="Entrar" Type="button" onClick={handleLogin} />
 
         <C.LabelSignup>
@@ -81,3 +80,4 @@ const Signin: React.FC = () => {
 };
 
 export default Signin;
+ 

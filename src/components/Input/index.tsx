@@ -1,4 +1,3 @@
-// src/components/Input/index.tsx
 import React from "react";
 import * as C from "./style";
 

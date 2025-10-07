@@ -9,4 +9,10 @@ export const Input = styled.input`
 
   background-color: #f0f2f5;
   border: none;
+
+  color: #000; /* deixa o texto digitado em preto */
+
+  &::placeholder {
+    color: #888; /* opcional: muda a cor do placeholder */
+  }
 `;

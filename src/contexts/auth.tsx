@@ -1,4 +1,3 @@
-// src/contexts/AuthContext.tsx
 import React, { createContext, useEffect, useState } from "react";
 
 type User = { email: string; password: string };

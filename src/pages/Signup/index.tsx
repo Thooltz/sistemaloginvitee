@@ -1,7 +1,7 @@
 import { useState, type ChangeEventHandler } from "react";
 import Input from "../../components/Input/index.tsx";
 import Button from "../../components/Button/index.tsx";
-import * as C from "./style.tsx"; // se o arquivo for styles.tsx, troque para "./styles.tsx"
+import * as C from "./style.tsx"; 
 import { Link, useNavigate } from "react-router-dom";
 import useAuth from "../../hooks/useAuth.tsx";
 
@@ -45,7 +45,7 @@ export default function Signup() {
       return;
     }
 
-    const res = signup(email, senha); // string de erro ou null
+    const res = signup(email, senha); 
     if (res) {
       setError(res);
       return;
